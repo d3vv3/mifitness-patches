@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.d3vv3"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Mi Fitness Patches"
+        description = "Patches for Xiaomi Mi Fitness"
+        source = "git@github.com:d3vv3/mifitness-patches.git"
+        author = "d3vv3"
+        contact = "https://github.com/d3vv3/mifitness-patches/issues"
+        website = "https://github.com/d3vv3/mifitness-patches"
         license = "GPLv3"
     }
 }
