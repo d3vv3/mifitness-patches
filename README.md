@@ -37,6 +37,8 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 &nbsp;
 
+<!-- PATCHES_END -->
+
 ## Development
 
 - Make all changes on the `dev` branch. Merge `dev` into `main` (no squash) for a stable release.
